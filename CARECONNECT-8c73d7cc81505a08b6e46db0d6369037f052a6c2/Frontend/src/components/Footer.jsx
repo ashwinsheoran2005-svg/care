@@ -69,8 +69,10 @@ const Footer = () => {
         <div>
           <h3 className="text-md font-semibold mb-4">Get In Touch</h3>
           <ul className="text-sm space-y-2">
-            <li>📞 +91-9696939189</li>
-            <li>✉️ careconnectapp@gmail.com</li>
+            <li>
+              <a href='tel:+919671817000'>📞 +91-9671817000</a>
+            </li>
+            <li><a href='mailto:careconnectappsupport@gmail.com'>✉️ careconnectappsupport@gmail.com</a></li>
             <li>🏥 YourHealth, Our Priority.</li>
           </ul>
         </div>
