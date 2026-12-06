@@ -46,7 +46,7 @@ const Footer = () => {
 
         {/* Left Section */}
         <div>
-          <img src={assets.careconnect} alt="CareConnect Logo" className="w-40 mb-4" />
+          <img src={assets.careconnect} alt="CareConnect Logo" className="w-[100px] m-[-10px] ml-[30px] mt-[-40px] mb-[-7px]" />
           <p className="text-sm leading-relaxed">
             CareConnect is a modern solution for booking doctor appointments. 
             Built with a user-first approach, it connects patients with trusted 
