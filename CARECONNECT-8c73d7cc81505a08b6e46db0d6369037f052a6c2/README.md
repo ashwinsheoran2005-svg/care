@@ -8,7 +8,7 @@
 
 ## 🌐 Live Demo
 
-**Frontend (User Side)**: [https://careconnect-jade.vercel.app](https://careconnect-jade.vercel.app)
+**Frontend (User Side)**: [https://careconnect.site](https://careconnect.site)
 
 ---
 
@@ -53,7 +53,7 @@
 - **Database**: MongoDB Atlas
 - **Authentication**: JWT
 - **Admin Panel**: React + Vite
-- **Deployment**: Vercel (Frontend/Admin), Render (Backend)
+- **Deployment**: AWS Amplify (Frontend/Admin), Render (Backend)
 
 ---
 

@@ -16,7 +16,7 @@ const Navbar = () => {
   }
 
   return (
-    <div className='flex items-center justify-between h-[100px] text-sm py-4 mb-5 border-b border-b-gray-400'>
+    <div className='flex items-center justify-between h-[100px] text-sm py-4 mb-5 border-b border-b-gray-400 '>
       {/* Logo */}
       <img onClick={()=>navigate('/')} className='w-[10%] ml-4 object-contain cursor-pointer' src={assets.careconnect} alt="logo" />
 
