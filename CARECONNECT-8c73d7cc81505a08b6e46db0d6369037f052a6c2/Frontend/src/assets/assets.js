@@ -39,7 +39,7 @@ import Pediatricians from './Pediatricians.svg'
 import careconnect from './careconnect.svg'
 import modified from './modified.svg'
 import Doctors from './Doctors.png'
-
+import favicon from './favicon.svg'
 
 export const assets = {
     appointment_img,
@@ -62,6 +62,7 @@ export const assets = {
     careconnect,
     modified,
     Doctors,
+    favicon,
 }
 
 export const specialityData = [
