@@ -100,10 +100,10 @@ npm install
 - CURRENCY=INR
 
 ### 🔧 Frontend .env
-- VITE_BACKEND_URI=https://your-backend-url
+- VITE_BACKEND_URL=https://your-backend-url
 
 ### 🔧 Admin .env
-- VITE_BACKEND_URI=https://your-backend-url
+- VITE_BACKEND_URL=https://your-backend-url
 
 ---
 ## ▶️ Run the Application
