@@ -50,7 +50,7 @@
 
 - **Frontend**: React.js, Tailwind CSS, Vite
 - **Backend**: Node.js, Express.js
-- **Database**: MongoDB Atlas
+- **Database**: DynamoBD, S3
 - **Authentication**: JWT
 - **Admin Panel**: React + Vite
 - **Deployment**: AWS Amplify (Frontend/Admin), Render (Backend)
